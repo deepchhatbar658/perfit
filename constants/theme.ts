@@ -16,6 +16,13 @@ export const Colors = {
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+    // Premium Colors
+    electricCyan: '#00F0FF',
+    neonLime: '#CCFF00',
+    vividPurple: '#BD00FF',
+    deepVoid: '#0A0A0A',
+    charcoal: '#121212',
+    lightGrey: '#A0A0A0',
   },
   dark: {
     text: '#ECEDEE',
@@ -24,6 +31,13 @@ export const Colors = {
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    // Premium Colors
+    electricCyan: '#00F0FF',
+    neonLime: '#CCFF00',
+    vividPurple: '#BD00FF',
+    deepVoid: '#0A0A0A',
+    charcoal: '#121212',
+    lightGrey: '#A0A0A0',
   },
 };
 

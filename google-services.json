@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600116138873",
+    "project_id": "trying-out-crashlytic",
+    "storage_bucket": "trying-out-crashlytic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600116138873:android:d49981d516533dbef9d5a8",
+        "android_client_info": {
+          "package_name": "com.anonymous.perfit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF4P12OIOD7k-wR4SGq8e32DGILjEgU38"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
